@@ -35,6 +35,12 @@ claude plugins marketplace add danielrosehill/Claude-Code-Plugins
 claude plugins install backup-planner@danielrosehill
 ```
 
+## Complementary plugins
+
+- [`batch-optical-archivist`](https://github.com/danielrosehill/Claude-Batch-Optical-Archivist-Plugin): Plan and burn batch M-Disc / BD-R / DVD archives from a source directory on Ubuntu, with copy multipliers for offsite…
+- [`rclone-manager`](https://github.com/danielrosehill/Rclone-Manager): Routine rclone admin: install/update, add/list/edit/delete remotes, add/list/edit/remove mounts as systemd user units,…
+- [`snap-it`](https://github.com/danielrosehill/Claude-Snap-It-Plugin): Manage BTRFS snapshots via snapper and btrfs from Claude Code — create, list, diff, rollback, and prune subvolume…
+
 ## License
 
 MIT
